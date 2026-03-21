@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <title>Vocabulary Practice</title>
+
+  <link rel="stylesheet" href="styles.css" />
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Diary of a Wimpy Villager Vocabulary</h1>
+
+    <p>Practice reading and understanding words from the story.</p>
+
+  </header>
+
+
+
+  <main>
+
+    <section class="word-bank">
+
+      <h2>Word Bank</h2>
+
+      <ul id="wordList">
+
+        <!-- Filled by JS -->
+
+      </ul>
+
+    </section>
+
+
+
+    <section class="activity" id="syllableActivity">
+
+      <h2>Activity 1: How Many Syllables?</h2>
+
+      <p>Type how many syllables each word has.</p>
+
+      <div id="syllableContainer">
+
+        <!-- Filled by JS -->
+
+      </div>
+
+      <button id="checkSyllablesBtn">Check Syllables</button>
+
+      <p id="syllableFeedback" class="feedback"></p>
+
+    </section>
+
+
+
+    <section class="activity" id="sentenceActivity">
+
+      <h2>Activity 2: Use in a Sentence</h2>
+
+      <p>Choose a word and write your own sentence using it.</p>
+
+      <label for="sentenceWordSelect">Choose a word:</label>
+
+      <select id="sentenceWordSelect">
+
+        <!-- Filled by JS -->
+
+      </select>
+
+      <textarea id="sentenceInput" rows="4" placeholder="Write your sentence here..."></textarea>
+
+      <button id="checkSentenceBtn">Save Sentence</button>
+
+      <p id="sentenceFeedback" class="feedback"></p>
+
+      <h3>Your Sentences</h3>
+
+      <ul id="sentenceList"></ul>
+
+    </section>
+
+
+
+    <section class="activity" id="matchActivity">
+
+      <h2>Activity 3: Match the Word</h2>
+
+      <p>Match each word to its synonym or definition.</p>
+
+      <div class="match-container">
+
+        <div class="match-column">
+
+          <h3>Words</h3>
+
+          <ul id="matchWords">
+
+            <!-- Filled by JS -->
+
+          </ul>
+
+        </div>
+
+        <div class="match-column">
+
+          <h3>Synonyms / Definitions</h3>
+
+          <ul id="matchDefinitions">
+
+            <!-- Filled by JS -->
+
+          </ul>
+
+        </div>
+
+      </div>
+
+      <button id="checkMatchBtn">Check Matches</button>
+
+      <p id="matchFeedback" class="feedback"></p>
+
+    </section>
+
+  </main>
+
+
+
+  <footer>
+
+    <p>Keep practicing—reading gets easier every day!</p>
+
+  </footer>
+
+
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
